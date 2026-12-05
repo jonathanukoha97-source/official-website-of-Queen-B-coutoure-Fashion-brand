@@ -1,0 +1,175 @@
+/* GENERAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+background: #080808;
+color: white;
+font-family: Arial, sans-serif;
+line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+background: #000;
+padding: 20px 7%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+border-bottom: 1px solid gold;
+}
+
+.logo,
+header h2 {
+color: gold;
+font-size: 25px;
+font-weight: bold;
+}
+
+/* NAVIGATION */
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: gold;
+}
+
+/* HERO SECTION */
+
+.hero {
+text-align: center;
+padding: 100px 20px;
+background: linear-gradient(
+rgba(0,0,0,0.7),
+rgba(0,0,0,0.8)
+), url('images/fashion.jpg');
+
+background-size: cover;
+background-position: center;
+
+}
+
+.hero h1 {
+color: gold;
+font-size: 45px;
+margin-bottom: 20px;
+}
+
+/* HEADINGS */
+
+h1, h2, h3 {
+letter-spacing: 1px;
+}
+
+/* BUTTONS */
+
+.btn {
+display: inline-block;
+background: gold;
+color: black;
+padding: 14px 28px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.btn:hover {
+background: white;
+transform: translateY(-3px);
+}
+
+/* SECTIONS */
+
+section {
+padding: 60px 8%;
+}
+
+/* SERVICE BOXES */
+
+.service-box {
+background: #181818;
+padding: 30px;
+border: 1px solid gold;
+border-radius: 10px;
+transition: 0.4s;
+}
+
+.service-box:hover {
+transform: translateY(-8px);
+}
+
+/* GALLERY */
+
+.gallery-item {
+background: #181818;
+border: 1px solid gold;
+border-radius: 10px;
+overflow: hidden;
+}
+
+.gallery-item img {
+width: 100%;
+object-fit: cover;
+}
+
+/* FORMS */
+
+input, select, textarea {
+width: 100%;
+padding: 13px;
+margin: 10px 0;
+background: #222;
+color: white;
+border: 1px solid gold;
+border-radius: 5px;
+}
+
+/* FOOTER */
+
+footer {
+background: black;
+color: gold;
+text-align: center;
+padding: 25px;
+border-top: 1px solid gold;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+header {
+    flex-direction: column;
+    gap: 15px;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 7px;
+}
+
+.hero h1 {
+    font-size: 30px;
+}
+
+section {
+    padding: 40px 5%;
+}
+
+}
